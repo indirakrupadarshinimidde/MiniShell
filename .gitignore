@@ -1,3 +1,6 @@
-minishell
 *.o
 .vscode/
+a.out
+*.out
+*.bz2
+f*.txt
